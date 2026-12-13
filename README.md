@@ -48,8 +48,9 @@
 | 09 | Imports and packages |
 | 10 | Python libraries |
 | 11 | Beginner projects |
-| 12A-E | Advanced functions, strings and formatting, programming concepts, OOP, execution and architecture |
-| Appendix | AI projects (11-20) |
+| 12A-F | Advanced functions, strings and formatting, programming concepts, OOP, execution and architecture, design patterns |
+| Appendix | ML algorithms (11-20) |
+| Appendix | AI projects (21-30) |
 
 ## 🚀 Getting started
 
