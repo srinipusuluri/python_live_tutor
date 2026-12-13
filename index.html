@@ -741,7 +741,7 @@ function show(i){
  $("title").textContent=l.t;$("subtitle").textContent=`Lesson ${current+1}: ${l.t}. Read, experiment with the code, and continue when ready.`;
  $("explanation").textContent=l.e;$("docs").innerHTML=(l.docs||[]).map(([name,url])=>`📚 For the detailed list: <a href="${url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">${name}</a>`).join("<br>");$("tip").textContent="💡 Student tip: "+l.tip;
  showAlgo(l.t);
- $("code").innerHTML=highlightPython(fullCode(l));renderInputs();$("output").textContent="Expected output:\n"+l.o;$("remember").textContent=l.m;
+ $("code").innerHTML=highlightPython(fullCode(l));renderInputs();$("output").textContent="Expected output:\n"+l.o.replace(/^Example output:\n/,"");$("remember").textContent=l.m;
  $("plots").innerHTML="";
  $("run").textContent=COLAB[l.t]?"▶ Run in Colab":"▶ Run this code";
  $("copyCode").style.display=COLAB[l.t]?"":"none";$("copyCode").textContent="📋 Copy code";
@@ -841,7 +841,7 @@ builtins.input = _browser_input
  }catch(err){const needKey=/api_key|OPENAI_API_KEY/.test(err.message);const mm=/ModuleNotFoundError: No module named '([\w.]+)'/.exec(err.message);$("output").textContent=needKey?"This project needs an LLM API key (for example OPENAI_API_KEY), so it cannot run in the browser.\n\nCopy the code, set your key as an environment variable and run it on your computer or in Google Colab. See the 🛠️ Environment Setup tab.":mm?`The package "${mm[1].split(".")[0]}" is not available in the browser runner.\n\nCopy this code and run it on your computer or in Google Colab:\n1. pip install ${mm[1].split(".")[0]}\n2. Run the file with python\n\nSee the 🛠️ Environment Setup tab for the steps.`:"Python error:\n"+err.message;$("status").textContent="Check the code and try again";}
  finally{btn.disabled=false;}
 };
-$("reset").onclick=()=>{$("plots").innerHTML="";$("code").innerHTML=highlightPython(fullCode(lessons[current]));renderInputs();$("output").textContent="Expected output:\n"+lessons[current].o;};
+$("reset").onclick=()=>{$("plots").innerHTML="";$("code").innerHTML=highlightPython(fullCode(lessons[current]));renderInputs();$("output").textContent="Expected output:\n"+lessons[current].o.replace(/^Example output:\n/,"");};
 // Editable code box: re-color while typing, keep the cursor in place
 (function(){
  const code=$("code");
