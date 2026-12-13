@@ -29,7 +29,7 @@
 | ▶️ | **Run Python in your browser** | Code examples run live, powered by [Pyodide](https://pyodide.org). Nothing to install. |
 | 🧠 | **60-question quiz** | Knowledge checks across every section, with a score at the end. |
 | 🎓 | **Completion certificate** | Enter your name and get a certificate when you finish. |
-| 🧩 | **Diagrams** | Visual explanations rendered with [Mermaid](https://mermaid.js.org). |
+| 🧩 | **Learning path diagram** | The study order, lesson ranges and time estimates at a glance. |
 | 🌗 | **Light and dark themes** | Your theme choice is remembered in your browser. |
 | 🛠️ | **Environment setup guide** | Google Colab, VS Code with `venv` and `requirements.txt`, Gemini help, and a troubleshooting section. |
 
@@ -78,7 +78,6 @@ python_live_tutor/
 
 - Plain **HTML, CSS and JavaScript**, with no framework and no build
 - **Pyodide** for running Python in the browser
-- **Mermaid** for diagrams
 - **GitHub Pages** for hosting
 
 ## 🔗 More from the same author
