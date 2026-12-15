@@ -732,6 +732,17 @@ function renderInputs(){
   wrap.appendChild(field);box.appendChild(wrap);
  });
 }
+const GH_BASE="https://github.com/srinipusuluri/python_live_tutor/blob/main/";
+const GH_LAST_LESSON=100; // lessons 1..100 have source files in the repo; raise this as more folders are added
+function ghSlug(t){return t.replace(/&/g,"and").toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");}
+function ghLinks(i){
+ if(i>=GH_LAST_LESSON)return "";
+ const l=lessons[i],parts=l.g.split(" · "),code=parts[0];
+ let n=0;for(let k=0;k<=i;k++)if(lessons[k].g===l.g)n++;
+ const folder=code+"_"+ghSlug(parts[1]),file=code+"_"+String(n).padStart(2,"0")+"_"+ghSlug(l.t)+".py";
+ const a=(u,t)=>`<a href="${GH_BASE}${u}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">${t}</a>`;
+ return `🐙 Source on GitHub: ${a(folder+"/"+file,file)} · ${a(folder+"/README.md","how to run (local, VS Code, Colab)")}`;
+}
 function show(i){
  $("introContent").style.display="none";
  $("quizContent").style.display="none";$("quizNav").innerHTML="";$("quizTab").classList.remove("active");$("envContent").style.display="none";$("aboutContent").style.display="none";$("aboutTab").classList.remove("active");$("envTab").classList.remove("active");
@@ -739,7 +750,7 @@ function show(i){
  $("introTab").classList.remove("active");
  current=Math.max(0,Math.min(lessons.length-1,i));const l=lessons[current];
  $("title").textContent=l.t;$("subtitle").textContent=`Lesson ${current+1}: ${l.t}. Read, experiment with the code, and continue when ready.`;
- $("explanation").textContent=l.e;$("docs").innerHTML=(l.docs||[]).map(([name,url])=>`📚 For the detailed list: <a href="${url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">${name}</a>`).join("<br>");$("tip").textContent="💡 Student tip: "+l.tip;
+ $("explanation").textContent=l.e;$("docs").innerHTML=(l.docs||[]).map(([name,url])=>`📚 For the detailed list: <a href="${url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">${name}</a>`).join("<br>")+((l.docs&&l.docs.length&&ghLinks(current))?"<br>":"")+ghLinks(current);$("tip").textContent="💡 Student tip: "+l.tip;
  showAlgo(l.t);
  $("code").innerHTML=highlightPython(fullCode(l));renderInputs();$("output").textContent="Expected output:\n"+l.o.replace(/^Example output:\n/,"");$("remember").textContent=l.m;
  $("plots").innerHTML="";
