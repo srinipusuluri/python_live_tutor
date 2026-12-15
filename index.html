@@ -110,7 +110,7 @@ body[data-theme="light"] .comment{color:#6d28d9}
 .env-chips button{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-weight:700;font-size:13px;cursor:pointer}
 .env-chips button:hover{border-color:var(--cyan)}
 .env-code{position:relative;background:#07101f;color:#c9f7df;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0 14px;overflow:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
-.env-code .copy-btn{position:sticky;float:right;top:0;margin:-6px -8px 0 8px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:12px;cursor:pointer}
+.env-code .code-tools{position:sticky;float:right;top:0;margin:-6px -8px 0 8px;display:flex;gap:6px}.env-code .copy-btn{padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:12px;cursor:pointer;font-weight:600}
 .env-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .env-card{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:14px}
 .env-card p{margin:4px 0;font-size:14px;color:var(--muted)}
@@ -163,7 +163,7 @@ body[data-theme="light"] .comment{color:#6d28d9}
 <main><section class="hero"><span class="tag">Your interactive classroom</span><h2 id="title">Welcome to Python</h2><p id="subtitle">Choose a topic on the left or start with the first lesson. Read the explanation, inspect the comments, run the code, then press Next.</p></section>
 <div id="lessonContent"><section class="card"><h3>🎯 What this concept is about</h3><div class="explain" id="explanation"></div><p id="docs" style="margin-top:10px"></p><div class="note" id="tip"></div></section>
 <section class="card" id="algoCard" style="display:none"></section>
-<section class="card"><div class="code-head"><h3>⌨️ Example code</h3><span>✏️ Click the code to edit it · then press Run</span></div><div class="code-legend"><span><i class="swatch" style="background:#ffd66b"></i>Lesson header comments</span><span><i class="swatch" style="background:#c4b5fd"></i>Inline teaching comments</span></div><pre><code id="code" contenteditable="plaintext-only" spellcheck="false" autocapitalize="off" aria-label="Editable Python code"></code></pre><div id="inputs" style="display:none"></div><div class="actions"><button class="run" id="run">▶ Run this code</button><button class="secondary" id="copyCode" style="display:none">📋 Copy code</button><button class="secondary" id="ghBtn" style="display:none" title="Open this lesson's source code on GitHub">🐙 View code on GitHub</button><button class="secondary" id="reset">↺ Restore example</button><span class="runner-status" id="status">Python engine loads when you run a lesson</span></div><div class="output-label">Live output</div><div class="output" id="output">Press “Run this code” to execute the example.</div><div id="plots" style="background:#fff;border-radius:11px;margin-top:12px;overflow:auto"></div></section>
+<section class="card"><div class="code-head"><h3>⌨️ Example code</h3><span>✏️ Click the code to edit it · then press Run</span></div><div class="code-legend"><span><i class="swatch" style="background:#ffd66b"></i>Lesson header comments</span><span><i class="swatch" style="background:#c4b5fd"></i>Inline teaching comments</span></div><pre><code id="code" contenteditable="plaintext-only" spellcheck="false" autocapitalize="off" aria-label="Editable Python code"></code></pre><div id="inputs" style="display:none"></div><div class="actions"><button class="run" id="run">▶ Run this code</button><button class="secondary" id="copyCode">📋 Copy code</button><button class="secondary" id="colabBtn" title="Copies the code and opens a new Google Colab notebook">☁️ Open in Colab</button><button class="secondary" id="ghBtn" style="display:none" title="Open this lesson's source code on GitHub">🐙 View code on GitHub</button><button class="secondary" id="reset">↺ Restore example</button><span class="runner-status" id="status">Python engine loads when you run a lesson</span></div><div class="output-label">Live output</div><div class="output" id="output">Press “Run this code” to execute the example.</div><div id="plots" style="background:#fff;border-radius:11px;margin-top:12px;overflow:auto"></div></section>
 <section class="card"><h3>🧠 Remember this</h3><div class="explain" id="remember"></div></section>
 <div class="navrow"><button class="primary" id="prev" style="min-width:130px">← Previous</button><button class="primary" id="next" style="min-width:130px">Next →</button></div><p class="small">Execution runs in your browser using Pyodide (Python compiled to WebAssembly). The first run needs an internet connection to load the Python runtime. No server is required.</p></div>
 <section class="card" id="aboutContent" style="display:none">
@@ -752,7 +752,7 @@ function show(i){
  $("code").innerHTML=highlightPython(fullCode(l));renderInputs();$("output").textContent="Expected output:\n"+l.o.replace(/^Example output:\n/,"");$("remember").textContent=l.m;
  $("plots").innerHTML="";
  $("run").textContent=COLAB[l.t]?"▶ Run in Colab":"▶ Run this code";
- $("copyCode").style.display=COLAB[l.t]?"":"none";$("copyCode").textContent="📋 Copy code";
+ $("copyCode").style.display="";$("copyCode").textContent="📋 Copy code";$("colabBtn").textContent="☁️ Open in Colab";
  $("ghBtn").style.display=GH_PATHS[current]?"":"none";
  $("progress").style.width=((current+1)/lessons.length*100)+"%";$("progressText").textContent=`Lesson ${current+1} of ${lessons.length}`;
  $("prev").disabled=current===0;$("prev").style.opacity=current===0?".45":"1";
@@ -814,13 +814,41 @@ function openInColab(cfg){
  copied.then(()=>{$("output").textContent="✅ Code copied. In the new Colab tab, click the first cell, paste (Ctrl+V or Cmd+V), then press Shift+Enter."+note;})
   .catch(()=>{$("output").textContent="Copy the code below into a Colab cell, then press Shift+Enter."+note+"\n\n"+cell;});
 }
-// Copies the same cell that "Run in Colab" copies, without opening a new tab
-$("copyCode").onclick=()=>{
- const cfg=COLAB[lessons[current].t];if(!cfg)return;
- const cell=colabCell(cfg,$("code").textContent),btn=$("copyCode");
- const copied=navigator.clipboard?navigator.clipboard.writeText(cell):Promise.reject();
- copied.then(()=>{btn.textContent="✅ Copied";setTimeout(()=>btn.textContent="📋 Copy code",2000);})
-  .catch(()=>{$("output").textContent="Copy the code below, then paste it into a Colab cell.\n\n"+cell;});
+// Cell for any lesson: lessons with a COLAB entry get their special setup; others get an auto pip line for third-party imports
+const STDLIB_SKIP=new Set(["sys","os","re","math","random","json","csv","time","datetime","collections","itertools","functools","typing","dataclasses","abc","copy","gc","weakref","string","pathlib","io","logging","unittest","threading","asyncio","statistics","decimal","fractions","heapq","bisect","operator","contextlib","enum","textwrap","traceback","inspect","pickle","sqlite3","urllib","http","argparse","subprocess","shutil","glob","tempfile","zipfile","hashlib","secrets","uuid","platform","timeit","warnings","queue","struct","array","calendar","locale","numbers","types","builtins","__future__","importlib","pprint","base64","html","xml","email","socket","signal","multiprocessing","concurrent","ast","dis","tokenize","keyword","this","turtle","tkinter"]);
+const PIP_NAMES={sklearn:"scikit-learn",cv2:"opencv-python",PIL:"pillow",bs4:"beautifulsoup4",yaml:"pyyaml",dotenv:"python-dotenv",skimage:"scikit-image"};
+function autoPip(src){
+ const mods=new Set(),re=/^\s*(?:from\s+([A-Za-z_][\w]*)[\w.]*\s+import|import\s+([A-Za-z_][\w.,\s]*))/gm;let m;
+ while((m=re.exec(src))){ if(m[1])mods.add(m[1]); else m[2].split(",").forEach(x=>{const n=x.trim().split(/\s+as\s+|\./)[0];if(n)mods.add(n);}); }
+ const need=[...mods].filter(x=>!STDLIB_SKIP.has(x)&&!["numpy","pandas","matplotlib","scipy","seaborn","tensorflow","torch","keras","sklearn","cv2","PIL","requests","bs4","yaml","IPython","google"].includes(x)&&!/^_/.test(x));
+ // keep only names that look like installable third-party packages used by the lessons (never user-defined modules)
+ return need.filter(x=>/^(pypdf|spacy|transformers|openai|langchain\w*|faiss|streamlit|nltk|gensim|xgboost|lightgbm|plotly|flask|fastapi|pydantic|tqdm|rich|click|sympy|statsmodels|wordcloud|joblib|dotenv|pytest|httpx|aiohttp|selenium|openpyxl|xlrd|docx|reportlab)$/.test(x)).map(x=>PIP_NAMES[x]||x);
+}
+function lessonCell(){
+ const src=$("code").textContent,cfg=COLAB[lessons[current].t];
+ if(cfg)return colabCell(cfg,src);
+ const pk=autoPip(src);
+ return (pk.length?"!pip install -q "+pk.join(" ")+"\n":"")+src;
+}
+async function copyText(text){
+ try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);return true;}}catch(e){}
+ try{const ta=document.createElement("textarea");ta.value=text;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();const ok=document.execCommand("copy");ta.remove();return ok;}catch(e){return false;}
+}
+// Copy the code of the current lesson (same cell that "Open in Colab" uses)
+$("copyCode").onclick=async()=>{
+ const btn=$("copyCode"),cell=lessonCell();
+ if(await copyText(cell)){btn.textContent="✅ Copied";setTimeout(()=>btn.textContent="📋 Copy code",2000);}
+ else $("output").textContent="Copy the code below, then paste it into a Colab cell.\n\n"+cell;
+};
+// Open a new Colab notebook with the code already on the clipboard
+$("colabBtn").onclick=async()=>{
+ const btn=$("colabBtn"),cell=lessonCell(),cfg=COLAB[lessons[current].t];
+ const ok=await copyText(cell);
+ window.open(COLAB_URL,"_blank","noopener");
+ const note=cfg&&cfg.note?"\n"+cfg.note:"";
+ if(ok){btn.textContent="✅ Copied · paste in Colab";setTimeout(()=>btn.textContent="☁️ Open in Colab",3500);
+  $("output").textContent="✅ Code copied. In the new Colab tab, click the first cell, paste (Ctrl+V or Cmd+V), then press Shift+Enter."+note;}
+ else $("output").textContent="Copy the code below into a Colab cell, then press Shift+Enter."+note+"\n\n"+cell;
 };
 $("run").onclick=async()=>{
  const colab=COLAB[lessons[current].t];
@@ -1000,9 +1028,15 @@ function showEnv(){
 $("envTab").onclick=showEnv;
 document.querySelectorAll("#envContent .env-chips button").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.go);if(t)t.scrollIntoView({behavior:"smooth",block:"start"});});
 document.querySelectorAll("#envContent pre.env-code").forEach(pre=>{
- const txt=pre.textContent;const btn=document.createElement("button");btn.className="copy-btn";btn.textContent="Copy";
- btn.onclick=async()=>{try{await navigator.clipboard.writeText(txt);btn.textContent="Copied ✓";}catch(e){const r=document.createRange();r.selectNodeContents(pre);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent="Press Ctrl+C";}setTimeout(()=>btn.textContent="Copy",1800);};
- pre.insertBefore(btn,pre.firstChild);
+ const txt=pre.textContent;
+ const bar=document.createElement("span");bar.className="code-tools";
+ const btn=document.createElement("button");btn.className="copy-btn";btn.textContent="📋 Copy";
+ btn.onclick=async()=>{const ok=await copyText(txt);if(!ok){const r=document.createRange();r.selectNodeContents(pre);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);}btn.textContent=ok?"✅ Copied":"Press Ctrl+C";setTimeout(()=>btn.textContent="📋 Copy",1800);};
+ bar.appendChild(btn);
+ const cb=document.createElement("button");cb.className="copy-btn";cb.textContent="☁️ Colab";cb.title="Copies the code and opens a new Google Colab notebook";
+ cb.onclick=async()=>{const ok=await copyText(txt);window.open(COLAB_URL,"_blank","noopener");cb.textContent=ok?"✅ Paste in Colab":"Copy manually";setTimeout(()=>cb.textContent="☁️ Colab",3000);};
+ bar.appendChild(cb);
+ pre.insertBefore(bar,pre.firstChild);
 });
 $("quizTab").onclick=showQuiz;
 $("practiceMode").onclick=()=>setQuizMode("practice");
