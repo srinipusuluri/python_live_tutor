@@ -12,8 +12,8 @@ Each lesson in the tutor is one `.py` file here, numbered `A3_<lesson>_<name>.py
 | `A3_25_ai_document_summarizer.py` | 25. AI Document Summarizer | internet |
 | `A3_26_ai_chatbot.py` | 26. AI Chatbot | input, API key |
 | `A3_27_langchain_question_answering_app.py` | 27. LangChain Question-Answering App | API key |
-| `A3_28_rag_document_question_answering.py` | 28. RAG Document Question-Answering | - |
-| `A3_29_pdf_ai_chatbot.py` | 29. PDF AI Chatbot | Streamlit app |
+| `A3_28_rag_document_question_answering.py` | 28. RAG Document Question-Answering | API key |
+| `A3_29_pdf_ai_chatbot.py` | 29. PDF AI Chatbot | API key, Streamlit app |
 | `A3_30_simple_ai_agent.py` | 30. Simple AI Agent | API key |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
