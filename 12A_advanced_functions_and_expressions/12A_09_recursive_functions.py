@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 9: Recursive Functions
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 09: Recursive Functions
 
 A recursive function calls itself on a smaller problem. It needs a base case
 that stops the recursion.

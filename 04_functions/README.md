@@ -3,11 +3,11 @@
 Runnable source code for **Item 04 – Functions** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `04_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `04_01_def_function.py` | def function | no |
-| `04_02_function_parameters.py` | Function parameters | no |
-| `04_03_return_values.py` | return values | no |
+| `04_01_def_function.py` | def function | - |
+| `04_02_function_parameters.py` | Function parameters | - |
+| `04_03_return_values.py` | return values | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

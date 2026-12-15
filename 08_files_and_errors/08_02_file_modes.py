@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 08 Files & errors | Lesson 2: File modes
+r"""Python Zero-to-Practice | 08 Files & errors | Lesson 02: File modes
 
 The mode controls what happens when a file is opened. Common modes: r reads, w
 writes and replaces existing content, a appends, x creates a new file and

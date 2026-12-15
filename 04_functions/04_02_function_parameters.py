@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 04 Functions | Lesson 2: Function parameters
+r"""Python Zero-to-Practice | 04 Functions | Lesson 02: Function parameters
 
 Parameters are names in a function definition. Arguments are the actual values
 passed when the function is called. Parameters let one function work with

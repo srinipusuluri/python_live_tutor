@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 7: String Interpolation
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 07: String Interpolation
 
 Interpolation means inserting dynamic values into text. Besides f-strings,
 string.Template is a safe choice for user-supplied templates, and nested

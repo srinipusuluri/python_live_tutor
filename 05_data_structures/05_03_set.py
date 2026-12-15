@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 05 Data structures | Lesson 3: Set
+r"""Python Zero-to-Practice | 05 Data structures | Lesson 03: Set
 
 A set is an unordered collection of unique values. Adding a duplicate does not
 create another copy. Sets support union, intersection and difference

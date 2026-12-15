@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 4: Scikit-learn
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 04: Scikit-learn
 
 Scikit-learn provides classical machine-learning tools for preprocessing,
 model training, evaluation and prediction. This example shows ten commonly

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 1: Class
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 01: Class
 
 A class is a blueprint for creating objects. It groups data (attributes) and
 behavior (methods) into one reusable design. Define a class with the class

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 3: Constructor: __init__
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 03: Constructor: __init__
 
 __init__ is the initializer method Python calls after creating a new instance.
 It commonly assigns starting values to the object's attributes. The first

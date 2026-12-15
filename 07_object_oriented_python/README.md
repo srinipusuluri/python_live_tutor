@@ -3,17 +3,17 @@
 Runnable source code for **Item 07 – Object-oriented Python** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `07_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `07_01_class.py` | Class | no |
-| `07_02_objects.py` | Objects | no |
-| `07_03_constructor_init.py` | Constructor: __init__ | no |
-| `07_04_inheritance.py` | Inheritance | no |
-| `07_05_polymorphism.py` | Polymorphism | no |
-| `07_06_encapsulation.py` | Encapsulation | no |
-| `07_07_abstraction.py` | Abstraction | no |
-| `07_08_class_methods.py` | Class methods | no |
-| `07_09_object_methods.py` | Object methods | no |
+| `07_01_class.py` | Class | - |
+| `07_02_objects.py` | Objects | - |
+| `07_03_constructor_init.py` | Constructor: __init__ | - |
+| `07_04_inheritance.py` | Inheritance | - |
+| `07_05_polymorphism.py` | Polymorphism | - |
+| `07_06_encapsulation.py` | Encapsulation | - |
+| `07_07_abstraction.py` | Abstraction | - |
+| `07_08_class_methods.py` | Class methods | - |
+| `07_09_object_methods.py` | Object methods | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

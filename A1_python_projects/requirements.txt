@@ -1,0 +1,9 @@
+beautifulsoup4
+gTTS
+matplotlib
+pandas
+pillow
+pypdf
+qrcode
+requests
+scikit-learn

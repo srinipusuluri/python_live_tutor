@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 3: Matplotlib
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 03: Matplotlib
 
 Matplotlib creates charts and visualizations. pyplot is its commonly used
 plotting interface. This example shows ten commonly used functions, and the

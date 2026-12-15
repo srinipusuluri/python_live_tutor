@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 3: Dice Roller
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 03: Dice Roller
 
 Roll one or more virtual dice. The program asks how many dice to roll,
 generates values from 1 to 6, and calculates the total.

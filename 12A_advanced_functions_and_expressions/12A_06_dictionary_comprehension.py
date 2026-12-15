@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 6: Dictionary Comprehension
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 06: Dictionary Comprehension
 
 A dictionary comprehension builds a dict from an iterable: {key: value for
 item in iterable}.

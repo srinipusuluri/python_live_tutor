@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 5: TensorFlow
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 05: TensorFlow
 
 TensorFlow is a machine-learning framework used to build and train models,
 including neural networks. This example shows ten commonly used APIs and runs

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 5: Abstraction (ABCs)
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 05: Abstraction (ABCs)
 
 An abstract base class (ABC) defines methods that every subclass must
 implement. You cannot create an object from the abstract class itself.

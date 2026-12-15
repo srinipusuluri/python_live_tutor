@@ -3,18 +3,18 @@
 Runnable source code for **Item 12D – Advanced object-oriented Python** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `12D_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `12D_01_inheritance_advanced.py` | Inheritance (advanced) | no |
-| `12D_02_multiple_inheritance.py` | Multiple Inheritance | no |
-| `12D_03_polymorphism_advanced.py` | Polymorphism (advanced) | no |
-| `12D_04_encapsulation_advanced.py` | Encapsulation (advanced) | no |
-| `12D_05_abstraction_abcs.py` | Abstraction (ABCs) | no |
-| `12D_06_staticmethod.py` | @staticmethod | no |
-| `12D_07_classmethod.py` | @classmethod | no |
-| `12D_08_property.py` | @property | no |
-| `12D_09_magic_methods.py` | Magic Methods | no |
-| `12D_10_dataclasses.py` | Dataclasses | no |
+| `12D_01_inheritance_advanced.py` | Inheritance (advanced) | - |
+| `12D_02_multiple_inheritance.py` | Multiple Inheritance | - |
+| `12D_03_polymorphism_advanced.py` | Polymorphism (advanced) | - |
+| `12D_04_encapsulation_advanced.py` | Encapsulation (advanced) | - |
+| `12D_05_abstraction_abcs.py` | Abstraction (ABCs) | - |
+| `12D_06_staticmethod.py` | @staticmethod | - |
+| `12D_07_classmethod.py` | @classmethod | - |
+| `12D_08_property.py` | @property | - |
+| `12D_09_magic_methods.py` | Magic Methods | - |
+| `12D_10_dataclasses.py` | Dataclasses | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

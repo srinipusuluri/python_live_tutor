@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 04 Functions | Lesson 1: def function
+r"""Python Zero-to-Practice | 04 Functions | Lesson 01: def function
 
 A function is a reusable block of code. Define it with def, give it a name,
 add parentheses, and indent its body. Call it by writing its name followed by

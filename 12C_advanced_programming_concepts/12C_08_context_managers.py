@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 8: Context Managers
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 08: Context Managers
 
 A context manager sets something up and always cleans it up, even after an
 error. The with statement uses it; open() is the best-known example.

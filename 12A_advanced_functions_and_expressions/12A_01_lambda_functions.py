@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 1: Lambda Functions
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 01: Lambda Functions
 
 A lambda is a small anonymous function written on one line: lambda arguments:
 expression. It is handy for short throw-away logic such as a sort key.

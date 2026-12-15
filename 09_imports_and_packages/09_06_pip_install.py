@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 6: pip install
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 06: pip install
 
 pip is Python's package installer. Use it in a terminal or notebook to install
 third-party packages, commonly with python -m pip install package-name. A

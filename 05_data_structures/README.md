@@ -3,12 +3,12 @@
 Runnable source code for **Item 05 – Data structures** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `05_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `05_01_list.py` | List | no |
-| `05_02_tuple.py` | Tuple | no |
-| `05_03_set.py` | Set | no |
-| `05_04_dictionary.py` | Dictionary | no |
+| `05_01_list.py` | List | - |
+| `05_02_tuple.py` | Tuple | - |
+| `05_03_set.py` | Set | - |
+| `05_04_dictionary.py` | Dictionary | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

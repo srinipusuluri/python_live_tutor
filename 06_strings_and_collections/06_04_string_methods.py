@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 4: String methods
+r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 04: String methods
 
 String methods perform common text operations. This example shows ten you will
 use often: strip, upper, lower, title, replace, split, join, find, count and

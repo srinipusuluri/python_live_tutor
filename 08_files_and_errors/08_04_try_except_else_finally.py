@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 08 Files & errors | Lesson 4: try / except / else / finally
+r"""Python Zero-to-Practice | 08 Files & errors | Lesson 04: try / except / else / finally
 
 else runs only when the try block completes without an exception. finally runs
 whether an exception occurred or not, making it useful for cleanup actions.

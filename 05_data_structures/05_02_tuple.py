@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 05 Data structures | Lesson 2: Tuple
+r"""Python Zero-to-Practice | 05 Data structures | Lesson 02: Tuple
 
 A tuple is an ordered, immutable collection. It is useful for a fixed group of
 values that should not be changed after creation. Tuples commonly use

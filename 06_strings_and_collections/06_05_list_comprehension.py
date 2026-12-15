@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 5: List comprehension
+r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 05: List comprehension
 
 A list comprehension builds a new list from an iterable in a compact
 expression. It can include a transformation and an optional condition.

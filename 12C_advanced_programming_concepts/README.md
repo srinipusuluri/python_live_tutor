@@ -3,18 +3,18 @@
 Runnable source code for **Item 12C – Advanced programming concepts** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `12C_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `12C_01_decorators.py` | Decorators | no |
-| `12C_02_generators.py` | Generators | no |
-| `12C_03_iterators.py` | Iterators | no |
-| `12C_04_closures.py` | Closures | no |
-| `12C_05_args.py` | *args | no |
-| `12C_06_kwargs.py` | **kwargs | no |
-| `12C_07_unpacking.py` | Unpacking | no |
-| `12C_08_context_managers.py` | Context Managers | no |
-| `12C_09_enumerate.py` | Enumerate | no |
-| `12C_10_zip.py` | Zip | no |
+| `12C_01_decorators.py` | Decorators | - |
+| `12C_02_generators.py` | Generators | - |
+| `12C_03_iterators.py` | Iterators | - |
+| `12C_04_closures.py` | Closures | - |
+| `12C_05_args.py` | *args | - |
+| `12C_06_kwargs.py` | **kwargs | - |
+| `12C_07_unpacking.py` | Unpacking | - |
+| `12C_08_context_managers.py` | Context Managers | - |
+| `12C_09_enumerate.py` | Enumerate | - |
+| `12C_10_zip.py` | Zip | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

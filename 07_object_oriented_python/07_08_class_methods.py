@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 8: Class methods
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 08: Class methods
 
 A class method receives the class as its first argument, conventionally cls.
 Decorate it with @classmethod. It is useful for alternate constructors and

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 5: Simple Calculator
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 05: Simple Calculator
 
 Create a calculator that accepts two numbers and an operator. A function
 performs the selected operation and handles division by zero safely.

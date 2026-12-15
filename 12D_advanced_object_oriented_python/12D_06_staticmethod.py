@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 6: @staticmethod
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 06: @staticmethod
 
 A static method belongs to the class's namespace but receives neither self nor
 cls. Use it for helper logic that does not need the object.

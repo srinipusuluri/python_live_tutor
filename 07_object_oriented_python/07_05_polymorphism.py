@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 5: Polymorphism
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 05: Polymorphism
 
 Polymorphism means different object types can respond to the same method call
 in their own way. Python often supports this through method overriding and

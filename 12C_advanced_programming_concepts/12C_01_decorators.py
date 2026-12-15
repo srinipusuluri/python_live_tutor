@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 1: Decorators
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 01: Decorators
 
 A decorator wraps a function to add behavior without changing its code. The
 @name syntax applies it when the function is defined.

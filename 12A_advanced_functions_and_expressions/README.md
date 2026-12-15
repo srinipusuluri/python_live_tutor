@@ -3,18 +3,18 @@
 Runnable source code for **Item 12A – Advanced functions & expressions** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `12A_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `12A_01_lambda_functions.py` | Lambda Functions | no |
-| `12A_02_map_function.py` | Map Function | no |
-| `12A_03_filter_function.py` | Filter Function | no |
-| `12A_04_reduce_function.py` | Reduce Function | no |
-| `12A_05_list_comprehension.py` | List Comprehension | no |
-| `12A_06_dictionary_comprehension.py` | Dictionary Comprehension | no |
-| `12A_07_set_comprehension.py` | Set Comprehension | no |
-| `12A_08_generator_expressions.py` | Generator Expressions | no |
-| `12A_09_recursive_functions.py` | Recursive Functions | no |
-| `12A_10_nested_functions.py` | Nested Functions | no |
+| `12A_01_lambda_functions.py` | Lambda Functions | - |
+| `12A_02_map_function.py` | Map Function | - |
+| `12A_03_filter_function.py` | Filter Function | - |
+| `12A_04_reduce_function.py` | Reduce Function | - |
+| `12A_05_list_comprehension.py` | List Comprehension | - |
+| `12A_06_dictionary_comprehension.py` | Dictionary Comprehension | - |
+| `12A_07_set_comprehension.py` | Set Comprehension | - |
+| `12A_08_generator_expressions.py` | Generator Expressions | - |
+| `12A_09_recursive_functions.py` | Recursive Functions | - |
+| `12A_10_nested_functions.py` | Nested Functions | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

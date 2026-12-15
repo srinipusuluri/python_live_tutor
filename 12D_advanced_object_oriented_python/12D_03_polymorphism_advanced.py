@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 3: Polymorphism (advanced)
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 03: Polymorphism (advanced)
 
 Different classes can offer the same method name, so one piece of code works
 with all of them. In Python this works by behavior (duck typing), not by type.

@@ -3,15 +3,15 @@
 Runnable source code for **Item 12B – Advanced strings & formatting** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `12B_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `12B_01_f_strings.py` | F-Strings | no |
-| `12B_02_string_formatting.py` | String Formatting | no |
-| `12B_03_raw_strings.py` | Raw Strings | no |
-| `12B_04_multiline_strings.py` | Multiline Strings | no |
-| `12B_05_reverse_and_step_slicing.py` | Reverse & Step Slicing | no |
-| `12B_06_regular_expressions.py` | Regular Expressions | no |
-| `12B_07_string_interpolation.py` | String Interpolation | no |
+| `12B_01_f_strings.py` | F-Strings | - |
+| `12B_02_string_formatting.py` | String Formatting | - |
+| `12B_03_raw_strings.py` | Raw Strings | - |
+| `12B_04_multiline_strings.py` | Multiline Strings | - |
+| `12B_05_reverse_and_step_slicing.py` | Reverse & Step Slicing | - |
+| `12B_06_regular_expressions.py` | Regular Expressions | - |
+| `12B_07_string_interpolation.py` | String Interpolation | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

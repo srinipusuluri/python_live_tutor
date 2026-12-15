@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 4: Inheritance
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 04: Inheritance
 
 Inheritance lets a child class reuse and extend a parent class. The child can
 use inherited attributes and methods, add new behavior, or override a method.

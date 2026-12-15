@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 2: Map Function
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 02: Map Function
 
 map(function, iterable) applies a function to every item and returns a lazy
 iterator. Wrap it in list() to see the results.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 3: Raw Strings
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 03: Raw Strings
 
 A raw string starts with r and treats backslashes as normal characters. It is
 ideal for Windows paths and regular expressions.

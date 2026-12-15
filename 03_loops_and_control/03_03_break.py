@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 3: break
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 03: break
 
 break immediately exits the nearest enclosing loop. Use it when a stop
 condition is reached before the loop naturally finishes.

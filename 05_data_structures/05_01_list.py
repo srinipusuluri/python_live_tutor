@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 05 Data structures | Lesson 1: List
+r"""Python Zero-to-Practice | 05 Data structures | Lesson 01: List
 
 A list is an ordered, mutable collection. It can contain repeated values and
 different data types. Use square brackets and access items by their zero-based

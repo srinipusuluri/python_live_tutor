@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 5: *args
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 05: *args
 
 *args collects any number of extra positional arguments into a tuple, so a
 function can accept a flexible number of inputs.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 5: pass
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 05: pass
 
 pass is a placeholder statement. It does nothing when executed, but it allows
 you to write a syntactically valid empty block while planning or building

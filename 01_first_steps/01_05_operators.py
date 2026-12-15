@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice | 01 First steps | Lesson 5: Operators
+r"""Python Zero-to-Practice | 01 First steps | Lesson 05: Operators
 
 Operators perform actions on values. Arithmetic operators calculate,
 comparison operators compare, logical operators combine conditions, and

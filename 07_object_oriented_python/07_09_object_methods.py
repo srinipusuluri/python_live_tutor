@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 9: Object methods
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 09: Object methods
 
 An instance method is defined inside a class and receives the current instance
 as self. It can read or update that object's attributes. This is the most

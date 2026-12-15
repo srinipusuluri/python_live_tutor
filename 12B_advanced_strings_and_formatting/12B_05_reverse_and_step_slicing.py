@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 5: Reverse & Step Slicing
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 05: Reverse & Step Slicing
 
 Slicing uses [start:stop:step]. A step of -1 walks backwards, so text[::-1]
 reverses a sequence.

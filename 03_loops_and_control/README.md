@@ -3,14 +3,14 @@
 Runnable source code for **Item 03 – Loops & control** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `03_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `03_01_for_loop.py` | for loop | no |
-| `03_02_while_loop.py` | while loop | no |
-| `03_03_break.py` | break | no |
-| `03_04_continue.py` | continue | no |
-| `03_05_pass.py` | pass | no |
-| `03_06_range.py` | range() | no |
+| `03_01_for_loop.py` | for loop | - |
+| `03_02_while_loop.py` | while loop | - |
+| `03_03_break.py` | break | - |
+| `03_04_continue.py` | continue | - |
+| `03_05_pass.py` | pass | - |
+| `03_06_range.py` | range() | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

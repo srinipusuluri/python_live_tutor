@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 4: Import submodules
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 04: Import submodules
 
 Packages organize related modules into a directory hierarchy. You can import a
 submodule, for example from pathlib import Path or import

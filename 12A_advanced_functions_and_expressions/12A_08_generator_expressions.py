@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 8: Generator Expressions
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 08: Generator Expressions
 
 A generator expression looks like a list comprehension with parentheses. It
 produces values one at a time instead of storing them all in memory.

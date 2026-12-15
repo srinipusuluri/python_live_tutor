@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 2: while loop
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 02: while loop
 
 A while loop repeats as long as its condition remains True. Update the state
 inside the loop so that it eventually stops.

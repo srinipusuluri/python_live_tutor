@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 5: List Comprehension
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 05: List Comprehension
 
 A list comprehension builds a list in one readable line: [expression for item
 in iterable if condition].

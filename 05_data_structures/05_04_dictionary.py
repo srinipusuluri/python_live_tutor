@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 05 Data structures | Lesson 4: Dictionary
+r"""Python Zero-to-Practice | 05 Data structures | Lesson 04: Dictionary
 
 A dictionary stores key-value pairs. Keys are unique and are used to look up
 values. Dictionaries are mutable and are commonly used for structured records.

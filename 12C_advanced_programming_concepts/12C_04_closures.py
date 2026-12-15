@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 4: Closures
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 04: Closures
 
 A closure is an inner function that remembers variables from the function that
 created it, even after that outer function has finished.

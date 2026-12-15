@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 6: range()
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 06: range()
 
 range() creates an iterable sequence of integers, commonly used with for.
 range(stop), range(start, stop), and range(start, stop, step) control the

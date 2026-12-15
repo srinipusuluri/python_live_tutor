@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 7: Set Comprehension
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 07: Set Comprehension
 
 A set comprehension works like a list comprehension but uses braces and keeps
 only unique values.

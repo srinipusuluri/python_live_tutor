@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 7: Abstraction
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 07: Abstraction
 
 Abstraction exposes the essential operations while hiding implementation
 details. Python's abc module provides ABC and abstractmethod for defining

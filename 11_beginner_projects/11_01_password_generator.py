@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 1: Password Generator
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 01: Password Generator
 
 Build a password generator that creates a strong random password. This project
 combines strings, loops, user input, and Python's secrets module, which is

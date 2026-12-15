@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 3: Filter Function
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 03: Filter Function
 
 filter(function, iterable) keeps only the items for which the function returns
 True. The result is a lazy iterator.

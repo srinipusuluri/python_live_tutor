@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 6: Encapsulation
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 06: Encapsulation
 
 Encapsulation keeps data and the methods that operate on it together. Python
 uses naming conventions such as _name for internal use and name mangling with

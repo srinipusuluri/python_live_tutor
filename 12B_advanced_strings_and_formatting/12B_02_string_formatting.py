@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 2: String Formatting
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 02: String Formatting
 
 str.format() fills {} placeholders with values. It supports positions, names
 and format specs, and works in all Python 3 versions.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 2: Multiple Inheritance
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 02: Multiple Inheritance
 
 A class can inherit from several parents. Python decides which method to use
 with the Method Resolution Order (MRO), shown in ClassName.__mro__.

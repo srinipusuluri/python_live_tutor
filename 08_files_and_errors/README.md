@@ -3,12 +3,12 @@
 Runnable source code for **Item 08 – Files & errors** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `08_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `08_01_open_a_file.py` | Open a file | no |
-| `08_02_file_modes.py` | File modes | no |
-| `08_03_try_except.py` | try / except | no |
-| `08_04_try_except_else_finally.py` | try / except / else / finally | no |
+| `08_01_open_a_file.py` | Open a file | - |
+| `08_02_file_modes.py` | File modes | - |
+| `08_03_try_except.py` | try / except | - |
+| `08_04_try_except_else_finally.py` | try / except / else / finally | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

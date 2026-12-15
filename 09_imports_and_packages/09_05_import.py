@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 5: import *
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 05: import *
 
 from module import * imports names that the module exposes for star imports.
 It can make code shorter, but it may overwrite existing names and make it

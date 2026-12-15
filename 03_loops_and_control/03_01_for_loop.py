@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 1: for loop
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 01: for loop
 
 A for loop repeats a block for each item in a sequence, such as a list, string
 or range. It is useful when you know what collection or sequence you want to

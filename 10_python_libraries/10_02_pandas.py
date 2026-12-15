@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 2: Pandas
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 02: Pandas
 
 Pandas is used to work with tabular data. A DataFrame is a labeled two-
 dimensional table and a Series is a labeled one-dimensional sequence. This

@@ -3,11 +3,11 @@
 Runnable source code for **Item 02 – Input & decisions** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `02_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `02_01_input.py` | Input | yes |
-| `02_02_output.py` | Output | no |
-| `02_03_conditional_statements.py` | Conditional statements | no |
+| `02_01_input.py` | Input | input |
+| `02_02_output.py` | Output | - |
+| `02_03_conditional_statements.py` | Conditional statements | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 4: Multiline Strings
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 04: Multiline Strings
 
 Triple quotes let a string span several lines and keep the line breaks. They
 are often used for messages, SQL and docstrings.

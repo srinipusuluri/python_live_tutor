@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 2: String operators
+r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 02: String operators
 
 Operators work with strings too. + concatenates strings, * repeats them, in
 checks membership, and == compares string values.

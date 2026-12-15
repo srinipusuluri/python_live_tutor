@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 1: Inheritance (advanced)
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 01: Inheritance (advanced)
 
 A child class can extend a parent and call the parent's code with super(). Use
 it to share behavior while adding specialised features.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 2: Generators
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 02: Generators
 
 A function that uses yield becomes a generator. It pauses at each yield and
 continues from there on the next request, so it can produce huge or endless

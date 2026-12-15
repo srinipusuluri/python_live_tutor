@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 7: Unit Converter
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 07: Unit Converter
 
 Convert distances between kilometers and miles. The program asks for a value
 and a direction, then uses a function and a conversion factor to calculate the

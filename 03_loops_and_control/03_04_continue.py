@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 03 Loops & control | Lesson 4: continue
+r"""Python Zero-to-Practice | 03 Loops & control | Lesson 04: continue
 
 continue skips the remaining statements in the current iteration and moves to
 the next iteration of the loop.

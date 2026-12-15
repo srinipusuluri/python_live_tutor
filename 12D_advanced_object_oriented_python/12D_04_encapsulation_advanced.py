@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 4: Encapsulation (advanced)
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 04: Encapsulation (advanced)
 
 Encapsulation protects an object's data. A single underscore marks something
 internal; a double underscore triggers name mangling to make accidental access

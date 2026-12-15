@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 6: Countdown Timer
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 06: Countdown Timer
 
 Build a simple countdown that starts from a number of seconds and counts down
 to zero. The time module pauses briefly between updates.

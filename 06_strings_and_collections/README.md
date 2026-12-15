@@ -3,13 +3,13 @@
 Runnable source code for **Item 06 – Strings & collections** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `06_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `06_01_strings.py` | Strings | no |
-| `06_02_string_operators.py` | String operators | no |
-| `06_03_string_slicing.py` | String slicing | no |
-| `06_04_string_methods.py` | String methods | no |
-| `06_05_list_comprehension.py` | List comprehension | no |
+| `06_01_strings.py` | Strings | - |
+| `06_02_string_operators.py` | String operators | - |
+| `06_03_string_slicing.py` | String slicing | - |
+| `06_04_string_methods.py` | String methods | - |
+| `06_05_list_comprehension.py` | List comprehension | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

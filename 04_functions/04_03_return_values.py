@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 04 Functions | Lesson 3: return values
+r"""Python Zero-to-Practice | 04 Functions | Lesson 03: return values
 
 return sends a result back to the code that called the function. A function
 can calculate a value without printing it. The caller can store or use the

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 08 Files & errors | Lesson 1: Open a file
+r"""Python Zero-to-Practice | 08 Files & errors | Lesson 01: Open a file
 
 open() creates a file object used to read or write a file. The with statement
 is recommended because it closes the file automatically when the block

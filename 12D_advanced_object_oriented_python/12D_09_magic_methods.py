@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 9: Magic Methods
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 09: Magic Methods
 
 Magic (dunder) methods such as __init__, __str__, __add__ and __len__ let your
 objects work with Python syntax and built-in functions.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 1: Exception Handling
+r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 01: Exception Handling
 
 Custom exceptions give errors meaningful names. Use raise to signal a problem,
 try/except to handle it, and finally for cleanup that must always happen.

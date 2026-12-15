@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 08 Files & errors | Lesson 3: try / except
+r"""Python Zero-to-Practice | 08 Files & errors | Lesson 03: try / except
 
 A try block contains code that might raise an exception. except handles a
 matching exception so the program can respond instead of stopping

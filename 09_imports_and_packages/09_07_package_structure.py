@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 7: Package structure
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 07: Package structure
 
 A package is a way to organize Python modules into folders. A typical project
 separates reusable code, tests, configuration and application entry points.

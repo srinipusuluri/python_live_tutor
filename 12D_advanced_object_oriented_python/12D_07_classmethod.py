@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 7: @classmethod
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 07: @classmethod
 
 A class method receives the class (cls) as its first argument. It is mostly
 used for alternative constructors that create objects from different input

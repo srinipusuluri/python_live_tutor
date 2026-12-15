@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 6: PyTorch
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 06: PyTorch
 
 PyTorch is a machine-learning framework with tensor operations and automatic
 differentiation. This example shows ten commonly used APIs and runs in Google

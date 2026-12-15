@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 3: Conditional statements
+r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 03: Conditional statements
 
 Conditional statements let a program choose which block to run. if checks the
 first condition, elif checks another if the earlier ones were False, and else

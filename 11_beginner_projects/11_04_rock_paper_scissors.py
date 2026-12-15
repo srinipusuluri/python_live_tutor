@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 4: Rock Paper Scissors
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 04: Rock Paper Scissors
 
 Play the classic game against the computer. The computer makes a random
 choice; your choice is compared with it to decide whether you win, lose, or

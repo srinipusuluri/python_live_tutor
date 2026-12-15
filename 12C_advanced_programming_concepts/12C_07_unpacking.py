@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 7: Unpacking
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 07: Unpacking
 
 Unpacking assigns the items of a sequence to several names at once. A starred
 name collects the leftovers, and ** merges dictionaries.

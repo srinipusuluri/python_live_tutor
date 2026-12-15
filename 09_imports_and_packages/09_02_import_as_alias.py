@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 2: import as (alias)
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 02: import as (alias)
 
 The as keyword gives an imported module or object a shorter local name.
 Aliases are common in data science, such as import numpy as np and import

@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice | 01 First steps | Lesson 3: Variables
+r"""Python Zero-to-Practice | 01 First steps | Lesson 03: Variables
 
 A variable is a named reference to a value. The assignment operator = binds a
 name to an object. Python figures out the type at runtime, so you do not

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 1: Input
+r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 01: Input
 
 input() reads text entered by a user and returns it as a string. Convert the
 result with int() or float() when you need numeric calculations.

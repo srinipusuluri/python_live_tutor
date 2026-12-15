@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 1: Strings
+r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 01: Strings
 
 A string is an immutable sequence of characters. Create one with single,
 double or triple quotes. Strings support indexing, slicing, searching, joining

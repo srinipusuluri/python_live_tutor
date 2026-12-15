@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 9: Enumerate
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 09: Enumerate
 
 enumerate() gives you a counter and the item together while looping, so you do
 not manage an index variable yourself.

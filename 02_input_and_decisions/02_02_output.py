@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 2: Output
+r"""Python Zero-to-Practice | 02 Input & decisions | Lesson 02: Output
 
 Output is information a program gives back. print() is the simplest output
 tool. It can print several values, use sep and end to control spacing and line

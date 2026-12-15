@@ -3,14 +3,21 @@
 Runnable source code for **Item 12E – Advanced execution & architecture** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `12E_<lesson>_<name>.py`.
 
-> Lessons 1-4 of 13 in this group are here so far; the rest will be added next.
-
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `12E_01_exception_handling.py` | Exception Handling | no |
-| `12E_02_file_handling.py` | File Handling | no |
-| `12E_03_modules_and_packages_custom.py` | Modules and Packages (custom) | no |
-| `12E_04_multithreading.py` | Multithreading | no |
+| `12E_01_exception_handling.py` | Exception Handling | - |
+| `12E_02_file_handling.py` | File Handling | - |
+| `12E_03_modules_and_packages_custom.py` | Modules and Packages (custom) | - |
+| `12E_04_multithreading.py` | Multithreading | - |
+| `12E_05_multiprocessing.py` | Multiprocessing | - |
+| `12E_06_asynchronous_programming.py` | Asynchronous Programming | - |
+| `12E_07_event_loops.py` | Event Loops | - |
+| `12E_08_type_hinting.py` | Type Hinting | - |
+| `12E_09_functional_programming.py` | Functional Programming | - |
+| `12E_10_design_patterns.py` | Design Patterns | - |
+| `12E_11_dependency_injection.py` | Dependency Injection | - |
+| `12E_12_memory_management.py` | Memory Management | - |
+| `12E_13_profiling_and_optimization.py` | Profiling and Optimization | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

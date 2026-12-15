@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 6: Regular Expressions
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 06: Regular Expressions
 
 The re module finds and transforms text patterns. re.findall returns all
 matches, re.sub replaces them and groups capture parts of a match.

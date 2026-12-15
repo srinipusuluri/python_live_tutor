@@ -1,0 +1,15 @@
+faiss-cpu
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+numpy
+openai
+pillow
+pypdf
+scikit-learn
+spacy
+streamlit
+tensorflow
+torch
+transformers

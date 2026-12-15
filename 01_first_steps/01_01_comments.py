@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice | 01 First steps | Lesson 1: Comments
+r"""Python Zero-to-Practice | 01 First steps | Lesson 01: Comments
 
 Comments are notes for humans. Python ignores them while executing your
 program. Use # for a single-line comment. Clear comments explain why a step

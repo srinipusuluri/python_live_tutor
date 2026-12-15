@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice | 01 First steps | Lesson 2: print() statement
+r"""Python Zero-to-Practice | 01 First steps | Lesson 02: print() statement
 
 print() displays information in the output area. It can display text, numbers,
 variables and several values together. Text is placed inside quotation marks.

@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 2: Objects
+r"""Python Zero-to-Practice | 07 Object-oriented Python | Lesson 02: Objects
 
 An object is an instance of a class. Each object can hold its own attribute
 values and use the methods defined by its class.

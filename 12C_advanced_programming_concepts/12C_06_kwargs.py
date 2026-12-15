@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 6: **kwargs
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 06: **kwargs
 
 **kwargs collects extra keyword arguments into a dictionary. It lets functions
 accept optional named settings and pass them on.

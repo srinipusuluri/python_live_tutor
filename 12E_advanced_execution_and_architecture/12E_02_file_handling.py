@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 2: File Handling
+r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 02: File Handling
 
 Python can read and write text, JSON, CSV and binary files. Use with open(...)
 so files close automatically, and the json and csv modules for structured

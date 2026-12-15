@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 2: Number Guessing Game
+r"""Python Zero-to-Practice | 11 Beginner projects | Lesson 02: Number Guessing Game
 
 The computer chooses a secret number. The player repeatedly guesses until the
 answer is correct. The program gives higher/lower hints and counts attempts.

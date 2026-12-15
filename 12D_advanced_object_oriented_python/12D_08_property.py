@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 8: @property
+r"""Python Zero-to-Practice | 12D Advanced object-oriented Python | Lesson 08: @property
 
 @property turns a method into an attribute you read without parentheses. A
 setter lets you validate values when they are assigned.

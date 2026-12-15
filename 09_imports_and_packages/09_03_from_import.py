@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 3: from … import
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 03: from … import
 
 from module import name brings a selected function, class or value into the
 current namespace. You can then use it without prefixing the module name.

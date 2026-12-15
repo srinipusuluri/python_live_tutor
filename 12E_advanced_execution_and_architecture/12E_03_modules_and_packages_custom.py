@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 3: Modules and Packages (custom)
+r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 03: Modules and Packages (custom)
 
 A module is a .py file; a package is a folder with modules (and usually
 __init__.py). This example creates a tiny package on the fly, then imports

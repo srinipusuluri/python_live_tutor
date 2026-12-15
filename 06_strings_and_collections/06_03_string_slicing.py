@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 3: String slicing
+r"""Python Zero-to-Practice | 06 Strings & collections | Lesson 03: String slicing
 
 Slicing extracts part of a sequence using [start:stop:step]. The start is
 included and stop is excluded. Negative indexes count from the end.

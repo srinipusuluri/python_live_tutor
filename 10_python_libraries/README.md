@@ -3,14 +3,14 @@
 Runnable source code for **Item 10 – Python libraries** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `10_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `10_01_numpy.py` | NumPy | no |
-| `10_02_pandas.py` | Pandas | no |
-| `10_03_matplotlib.py` | Matplotlib | no |
-| `10_04_scikit_learn.py` | Scikit-learn | no |
-| `10_05_tensorflow.py` | TensorFlow | no |
-| `10_06_pytorch.py` | PyTorch | no |
+| `10_01_numpy.py` | NumPy | - |
+| `10_02_pandas.py` | Pandas | - |
+| `10_03_matplotlib.py` | Matplotlib | - |
+| `10_04_scikit_learn.py` | Scikit-learn | internet |
+| `10_05_tensorflow.py` | TensorFlow | - |
+| `10_06_pytorch.py` | PyTorch | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 
@@ -45,6 +45,8 @@ Packages needed: `matplotlib`, `numpy`, `pandas`, `scikit-learn`, `tensorflow`, 
    ```
 
 **Charts:** lessons using Matplotlib open a chart window. On a server or WSL without a display, run with `MPLBACKEND=Agg python <file>` to skip the window.
+
+**Internet:** lessons marked `internet` download data, models or web pages, so they need a connection (first run of model lessons can take a while).
 
 ## 2. Run in VS Code
 

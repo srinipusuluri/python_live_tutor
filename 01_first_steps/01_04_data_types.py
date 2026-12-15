@@ -1,4 +1,4 @@
-"""Python Zero-to-Practice | 01 First steps | Lesson 4: Data types
+r"""Python Zero-to-Practice | 01 First steps | Lesson 04: Data types
 
 A data type describes what kind of value an object represents. Common beginner
 types include int (whole numbers), float (decimal numbers), str (text), bool

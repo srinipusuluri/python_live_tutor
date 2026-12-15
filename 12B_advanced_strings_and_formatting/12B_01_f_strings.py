@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 1: F-Strings
+r"""Python Zero-to-Practice | 12B Advanced strings & formatting | Lesson 01: F-Strings
 
 f-strings place expressions inside {curly braces} in a string that starts with
 f. You can also control formatting after a colon.

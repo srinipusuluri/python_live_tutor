@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 4: Reduce Function
+r"""Python Zero-to-Practice | 12A Advanced functions & expressions | Lesson 04: Reduce Function
 
 functools.reduce combines all items of an iterable into one value by applying
 a two-argument function again and again.

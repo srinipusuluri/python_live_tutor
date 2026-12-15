@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 10 Python libraries | Lesson 1: NumPy
+r"""Python Zero-to-Practice | 10 Python libraries | Lesson 01: NumPy
 
 NumPy is a foundational library for numerical computing. Its ndarray stores
 multi-dimensional arrays and supports fast vectorized operations. This example

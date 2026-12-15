@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 1: import
+r"""Python Zero-to-Practice | 09 Imports & packages | Lesson 01: import
 
 import loads a module so you can use its functions, classes and values. A
 module is usually a Python file. Use the module name before a member, such as

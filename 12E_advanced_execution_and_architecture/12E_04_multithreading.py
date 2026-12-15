@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 4: Multithreading
+r"""Python Zero-to-Practice | 12E Advanced execution & architecture | Lesson 04: Multithreading
 
 Threads let several tasks make progress at once, which is ideal for waiting on
 I/O such as downloads. Use a Lock to protect shared data.

@@ -3,15 +3,15 @@
 Runnable source code for **Item 09 – Imports & packages** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `09_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `09_01_import.py` | import | no |
-| `09_02_import_as_alias.py` | import as (alias) | no |
-| `09_03_from_import.py` | from … import | no |
-| `09_04_import_submodules.py` | Import submodules | no |
-| `09_05_import.py` | import * | no |
-| `09_06_pip_install.py` | pip install | no |
-| `09_07_package_structure.py` | Package structure | no |
+| `09_01_import.py` | import | - |
+| `09_02_import_as_alias.py` | import as (alias) | - |
+| `09_03_from_import.py` | from … import | - |
+| `09_04_import_submodules.py` | Import submodules | - |
+| `09_05_import.py` | import * | - |
+| `09_06_pip_install.py` | pip install | - |
+| `09_07_package_structure.py` | Package structure | - |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 

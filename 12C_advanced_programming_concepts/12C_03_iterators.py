@@ -1,4 +1,4 @@
-r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 3: Iterators
+r"""Python Zero-to-Practice | 12C Advanced programming concepts | Lesson 03: Iterators
 
 An iterator is an object with __iter__ and __next__. iter() creates one from
 any iterable and next() fetches the next value until StopIteration is raised.

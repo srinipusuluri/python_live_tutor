@@ -3,15 +3,15 @@
 Runnable source code for **Item 11 – Beginner projects** of [Python Zero-to-Practice](https://srinipusuluri.github.io/python_live_tutor/).
 Each lesson in the tutor is one `.py` file here, numbered `11_<lesson>_<name>.py`.
 
-| File | Lesson | Needs input? |
+| File | Lesson | Needs |
 |---|---|---|
-| `11_01_password_generator.py` | Password Generator | yes |
-| `11_02_number_guessing_game.py` | Number Guessing Game | yes |
-| `11_03_dice_roller.py` | Dice Roller | yes |
-| `11_04_rock_paper_scissors.py` | Rock Paper Scissors | yes |
-| `11_05_simple_calculator.py` | Simple Calculator | yes |
-| `11_06_countdown_timer.py` | Countdown Timer | yes |
-| `11_07_unit_converter.py` | Unit Converter | yes |
+| `11_01_password_generator.py` | Password Generator | input |
+| `11_02_number_guessing_game.py` | Number Guessing Game | input |
+| `11_03_dice_roller.py` | Dice Roller | input |
+| `11_04_rock_paper_scissors.py` | Rock Paper Scissors | input |
+| `11_05_simple_calculator.py` | Simple Calculator | input |
+| `11_06_countdown_timer.py` | Countdown Timer | input |
+| `11_07_unit_converter.py` | Unit Converter | input |
 
 Each file's top docstring shows the lesson explanation and the **expected output**.
 
